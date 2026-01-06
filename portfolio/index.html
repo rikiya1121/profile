@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="後藤 力哉のポートフォリオ。制作物・スキル・設計書を掲載しています。" />
+  <title>Rikiya Goto | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+
+  <!-- ヘッダー / ナビゲーション -->
+  <header class="header" id="top">
+    <div class="header__inner">
+      <a class="logo" href="#top" aria-label="トップへ">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__text">Rikiya Goto</span>
+      </a>
+
+      <nav class="nav" aria-label="ページ内ナビゲーション">
+        <a class="nav__link" href="#about">このサイトについて</a>
+        <a class="nav__link" href="#profile">プロフィール</a>
+        <a class="nav__link" href="#works">ポートフォリオ</a>
+        <a class="nav__link" href="#skills">スキル</a>
+        <a class="nav__link" href="#contact">連絡先</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btnIcon" id="themeBtn" type="button" aria-label="テーマ切替">
+          <span class="btnIcon__dot" aria-hidden="true"></span>
+        </button>
+        <button class="btnMenu" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- モバイルメニュー -->
+  <div class="mobileMenu" id="mobileMenu" hidden>
+    <div class="mobileMenu__inner">
+      <a href="#about" class="mobileMenu__link">このサイトについて</a>
+      <a href="#profile" class="mobileMenu__link">プロフィール</a>
+      <a href="#works" class="mobileMenu__link">ポートフォリオ</a>
+      <a href="#skills" class="mobileMenu__link">スキル</a>
+      <a href="#contact" class="mobileMenu__link">連絡先</a>
+    </div>
+  </div>
+
+  <main class="main">
+    
+    <!-- メイン（ヒーロー） -->
+    <section class="hero" aria-label="メインビジュアル">
+      <div class="hero__inner">
+        <div class="heroIntro">
+          <p class="heroIntro__kicker">PORTFOLIO</p>
+          <h1 class="heroIntro__title">考動で、課題を言語化し提案できるSEへ。</h1>
+          <p class="heroIntro__lead">HAL名古屋 高度情報学科 WEB開発専攻（3年）｜上流工程とWeb開発を軸に、設計→実装→テストまで一貫して取り組んでいます。</p>
+
+          <div class="heroIntro__cta">
+            <a class="btn" href="#works">Works</a>
+            <a class="btn btn--ghost" href="#profile">Profile</a>
+            <a class="btn btn--ghost" href="#contact">Contact</a>
+          </div>
+
+          <ul class="heroIntro__chips" aria-label="キーワード">
+            <li class="chip">上流工程</li>
+            <li class="chip">要件整理・言語化</li>
+            <li class="chip">Vue / PHP / MySQL</li>
+          </ul>
+        </div>
+
+        <div class="heroVisual">
+          <div class="heroVisual__frame">
+            <img src="assets/profile.jpg" alt="後藤 力哉のプロフィール写真" />
+          </div>
+          <p class="heroVisual__caption">Rikiya Goto / 27卒</p>
+        </div>
+      </div>
+
+      <a class="scrollCue" href="#profile" aria-label="プロフィールへスクロール">
+        <span class="scrollCue__dot" aria-hidden="true"></span>
+        <span class="scrollCue__text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- プロフィール -->
+<section class="section section--profile" id="profile">
+      <div class="section__inner">
+        <h2 class="section__title section__title--big">Profile</h2>
+        <p class="section__lead">少ない文字でも伝わるように、実物（スクリーンショット）と成果物を中心にまとめています。</p>
+
+        <div class="profileCard reveal">
+          <div class="profileCard__avatar">
+            <img src="assets/profile_personal.jpg" alt="後藤 力哉の写真" />
+          </div>
+
+          <div class="profileCard__body">
+            <h3 class="profileCard__name">後藤 力哉 <span>Rikiya Goto</span></h3>
+            <p class="profileCard__role">HAL名古屋 高度情報学科 / Web開発専攻（3年）｜SE志望（将来PM）</p>
+
+            <div class="profileCard__facts">
+              <div class="fact">
+                <p class="fact__k">趣味</p>
+                <p class="fact__v">古着で自分らしさを表現すること</p>
+              </div>
+<div class="fact">
+                <p class="fact__k">強み</p>
+                <p class="fact__v">目標に向けて粘り強く取り組み、必要に応じて周囲を巻き込めるコミュニケーション力と考動力です。</p>
+              </div>
+            </div>
+
+            <div class="profileCard__links">
+              <a class="miniLink" href="mailto:riki1105goto@icloud.com">riki1105goto@icloud.com</a>
+              <a class="miniLink" href="https://github.com/rikiya1121" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <p class="profileCard__tagline">私を一言で表すなら<span class="quote">考動派</span>です</p>
+
+            <div class="profileBio reveal">
+              <h4 class="profileBio__label">自己紹介</h4>
+              <p class="profileBio__text">象徴的なエピソードとして、学業において上流工程を学びたいと思った際、授業外で先生方に指導を仰ぎ、実際に設計書を作成して企業の方に見ていただいたことや、また学外活動としては、アパレル店でのアルバイト経験を活かし、個人で古着のイベントに出店活動を行ったことです。このように私は目標を定め考動することを心がけています。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="profileLifeHead reveal">
+          <h3 class="profileLifeHead__title">生い立ち</h3>
+          <p class="profileLifeHead__lead">これまでの経験を時系列でまとめています。</p>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline__line" aria-hidden="true">
+            <div class="timeline__fill" id="timelineFill"></div>
+          </div>
+
+          <div class="timelinePreview" id="timelinePreview" aria-hidden="true">
+            <img id="timelinePreviewImg" src="" alt="" />
+            <div class="timelinePreview__shine" aria-hidden="true"></div>
+          </div>
+
+          <ol class="timeline__list">
+            <li class="timelineItem reveal">
+              <div class="timelineItem__meta">
+                <p class="timelineItem__when">誕生</p>
+                <img class="timelineItem__icon" src="assets/tl_birth.svg" alt="" loading="lazy" />
+              </div>
+              <div class="timelineItem__card">
+                <p class="timelineItem__title">岐阜県各務原市で育つ</p>
+                <p class="timelineItem__desc">姉との2人きょうだいの弟として誕生。元気にのびのび過ごす。</p>
+              </div>
+            </li>
+
+            <li class="timelineItem reveal">
+              <div class="timelineItem__meta">
+                <p class="timelineItem__when">保育園</p>
+                <img class="timelineItem__icon" src="assets/tl_play.svg" alt="" loading="lazy" />
+              </div>
+              <div class="timelineItem__card">
+                <p class="timelineItem__title">投げこま遊びに熱中</p>
+                <p class="timelineItem__desc">友達と技を競い合う毎日。好きなことはとことん続けるタイプ。</p>
+              </div>
+            </li>
+
+            <li class="timelineItem reveal">
+              <div class="timelineItem__meta">
+                <p class="timelineItem__when">小学生</p>
+                <img class="timelineItem__icon" src="assets/tl_sports.svg" alt="" loading="lazy" />
+              </div>
+              <div class="timelineItem__card">
+                <p class="timelineItem__title">スポーツとチームプレー</p>
+                <p class="timelineItem__desc">ドッジボールや野球を通して、協力して勝つ面白さを知る。</p>
+              </div>
+            </li>
+
+            <li class="timelineItem reveal">
+              <div class="timelineItem__meta">
+                <p class="timelineItem__when">中学生</p>
+                <img class="timelineItem__icon" src="assets/tl_it.svg" alt="" loading="lazy" />
+              </div>
+              <div class="timelineItem__card">
+                <p class="timelineItem__title">ITに興味を持つ</p>
+                <p class="timelineItem__desc">従兄弟がHAL名古屋へ進学したことがきっかけでIT分野を知る。</p>
+              </div>
+            </li>
+
+            <li class="timelineItem reveal" data-preview="assets/life_osaka.jpg">
+              <div class="timelineItem__meta">
+                <p class="timelineItem__when">高校</p>
+                <img class="timelineItem__icon" src="assets/tl_fashion.svg" alt="" loading="lazy" />
+              </div>
+              <div class="timelineItem__card">
+                <p class="timelineItem__title">古着と出会い、探究が加速</p>
+                <p class="timelineItem__desc">服のデザインやブランド背景を調べることに熱中。興味の深掘りが得意に。</p>
+              </div>
+            </li>
+
+            <li class="timelineItem reveal" data-preview="assets/life_friends.jpg">
+              <div class="timelineItem__meta">
+                <p class="timelineItem__when">アパレル</p>
+                <img class="timelineItem__icon" src="assets/tl_event.svg" alt="" loading="lazy" />
+              </div>
+              <div class="timelineItem__card">
+                <p class="timelineItem__title">接客×提案で実力を磨く</p>
+                <p class="timelineItem__desc">アルバイト経験を活かし、古着イベントへの出店も実施。提案力と行動力を磨く。</p>
+              </div>
+            </li>
+
+            <li class="timelineItem reveal" data-preview="assets/job_screen.png">
+              <div class="timelineItem__meta">
+                <p class="timelineItem__when">HAL名古屋</p>
+                <img class="timelineItem__icon" src="assets/tl_hal.svg" alt="" loading="lazy" />
+              </div>
+              <div class="timelineItem__card">
+                <p class="timelineItem__title">WEB求人管理システムを開発</p>
+                <p class="timelineItem__desc">設計→実装→テストまで一連の工程を経験。</p>
+              </div>
+            </li>
+
+            <li class="timelineItem reveal" data-preview="assets/basic_design_preview.png">
+              <div class="timelineItem__meta">
+                <p class="timelineItem__when">2025/10</p>
+                <img class="timelineItem__icon" src="assets/tl_hal.svg" alt="" loading="lazy" />
+              </div>
+              <div class="timelineItem__card">
+                <p class="timelineItem__title">基本設計書を作成（上流工程）</p>
+                <p class="timelineItem__desc">提示された要件定義書をもとに企業の方とヒアリングを行いながら設計書を作成。</p>
+              </div>
+            </li>
+
+            <li class="timelineItem reveal" data-preview="assets/armani_slide_01.jpg">
+              <div class="timelineItem__meta">
+                <p class="timelineItem__when">2025/12</p>
+                <img class="timelineItem__icon" src="assets/tl_event.svg" alt="" loading="lazy" />
+              </div>
+              <div class="timelineItem__card">
+                <p class="timelineItem__title">GIORGIO ARMANI リニューアル制作</p>
+                <p class="timelineItem__desc">既存サイトを再設計し、デザインカンプ〜実装まで制作。完成：12月下旬。</p>
+              </div>
+            </li>
+          </ol>
+
+        </div>
+
+        <div class="profileMessage reveal">
+          <h3 class="profileMessage__title">目指す姿</h3>
+          <p class="profileMessage__p">双方の意見をくみ取りながら課題を言語化し、提案ができるSEを目指します。</p>
+        </div>
+
+        
+
+      </div>
+    </section>
+
+
+    <!-- このサイトについて -->
+    <section class="section section--about" id="about">
+      <div class="section__inner">
+        <h2 class="section__title">長期インターン参加理由</h2>
+        
+        <div class="aboutGrid">
+          <div class="aboutCard reveal">
+            <h3 class="aboutCard__title">参加理由</h3>
+            <p class="aboutCard__headline">学生のうちから実務でスキルを伸ばしたい</p>
+            <p class="aboutCard__body">情報系の専門学校に通っており、日常的にプログラミングや上流工程について勉学に励んでおります。その中で夏に経験した2週間の実務型インターンを通して、学生のうちから自分のスキルを伸ばし、スキルアップしたうえで就職したいと考えるようになりました。そのため、より長期で実務に触れながら成長できる環境に挑戦したいと思っています。</p>
+          </div>
+</div>
+      </div>
+    </section>
+
+    <!-- Works（制作物） -->
+    <section class="section section--works" id="works">
+      <div class="section__inner">
+        <h2 class="section__title section__title--big">Works</h2>
+        <p class="section__lead">作品</p>
+
+        <div class="worksSlider" id="worksSlider">
+          <button class="worksNav worksNav--prev no-ripple" id="worksPrev" type="button" aria-label="前の作品へ">‹</button>
+
+          <div class="worksViewport" id="worksViewport" data-dragscroll aria-label="作品スライダー">
+            <div class="worksTrack" id="worksTrack">
+              <button class="workItem reveal" data-work="job" type="button">
+                <div class="workItem__thumb">
+                  <img class="workItem__img" src="assets/work_job.png" alt="WEB求人管理システムの画面スクリーンショット" loading="lazy" />
+                </div>
+                <div class="workItem__meta">
+                  <h3 class="workItem__name">WEB求人管理システム</h3>
+                  <p class="workItem__desc">設計→実装→テスト / 実物スクショ</p>
+                </div>
+              </button>
+
+              <button class="workItem reveal" data-work="docs" type="button">
+                <div class="workItem__thumb">
+                  <img class="workItem__img" src="assets/basic_design_preview.png" alt="WEB求人管理システム 基本設計書（抜粋プレビュー）" loading="lazy" />
+                </div>
+                <div class="workItem__meta">
+                  <h3 class="workItem__name">基本設計書（WEB求人管理システム）</h3>
+                  <p class="workItem__desc">画面設計 / 入力規則 / 認識合わせ</p>
+                  <span class="workItem__pill">作成：10月中旬</span>
+                </div>
+              </button>
+
+              <button class="workItem reveal" data-work="armani" type="button">
+                <div class="workItem__thumb">
+                  <img class="workItem__img" src="assets/work_armani.png" alt="GIORGIO ARMANI サイトリニューアル（スクリーンショット）" loading="lazy" />
+                </div>
+                <div class="workItem__meta">
+                  <h3 class="workItem__name">GIORGIO ARMANI サイトリニューアル</h3>
+                  <p class="workItem__desc">既存サイトを再設計 / Figmaデザインカンプ</p>
+                  <span class="workItem__pill">完成：12月下旬</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <button class="worksNav worksNav--next no-ripple" id="worksNext" type="button" aria-label="次の作品へ">›</button>
+        </div>
+
+        <div class="worksDots" id="worksDots" aria-label="作品のページ"></div>
+
+
+        <div class="worksHint reveal">
+          <span class="worksHint__dot" aria-hidden="true"></span>
+          <p>作品は<strong>実物のスクリーンショット</strong>を使用しています。タップで詳細が開きます。</p>
+        </div>
+</div>
+    </section>
+
+    <!-- スキル -->
+    <section class="section section--skills" id="skills">
+      <div class="section__inner">
+        <h2 class="section__title">My skill set</h2>
+        <p class="section__lead">業務・学業で扱った技術を中心に、要点だけまとめています。</p>
+
+        <div class="skillGrid">
+          <div class="skillBox reveal">
+            <h3 class="skillBox__title">Frontend</h3>
+
+            <ul class="skillList">
+              <li>HTML / CSS（レスポンシブ / アニメーション）</li>
+              <li>JavaScript（UI制御 / DOM / Fetch）</li>
+              <li>Vue.js（コンポーネント設計 / 画面実装）</li>
+            </ul>
+</div>
+          <div class="skillBox reveal">
+            <h3 class="skillBox__title">Backend / DB</h3>
+
+            <ul class="skillList">
+              <li>PHP（CRUD / セッション認証）</li>
+              <li>MySQL（テーブル設計 / JOIN / 正規化）</li>
+              <li>XAMPP環境での開発（Apache / phpMyAdmin）</li>
+            </ul>
+</div>
+          <div class="skillBox reveal">
+            <h3 class="skillBox__title">Design / Docs</h3>
+
+            <ul class="skillList">
+              <li>Figma（ワイヤー / デザインカンプ）</li>
+              <li>基本設計書（画面設計 / IF定義 / テーブル設計）</li>
+              <li>Git / GitHub（バージョン管理）</li>
+            </ul>
+</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--docs" id="docs">
+      <div class="section__inner">
+        <h2 class="section__title">Documents</h2>
+        <p class="section__lead">基本設計書をダウンロードできます。</p>
+        <a class="docCard reveal" href="assets/basic_design.xlsx" download>
+          <div class="docCard__icon" aria-hidden="true">XLSX</div>
+          <div class="docCard__body">
+            <p class="docCard__title">Web求人管理システム 基本設計書</p>
+            <p class="docCard__desc">画面設計 / 項目定義 / 入力ルール など</p>
+          </div>
+          <span class="docCard__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+    <!-- 連絡先 -->
+<section class="section section--contact" id="contact">
+      <div class="section__inner">
+        <h2 class="section__title">Contact</h2>
+        <p class="section__lead">ご連絡はメール、またはGitHubからお願いします。</p>
+
+        <div class="contactGrid">
+          <a class="contactCard reveal" href="mailto:riki1105goto@icloud.com">riki1105goto@icloud.com</a>
+          <a class="contactCard reveal" href="https://github.com/rikiya1121" target="_blank" rel="noopener">github.com/rikiya1121</a>
+        </div>
+</div>
+    </section>
+
+    <footer class="footer">
+      <p class="small muted">© <span id="year"></span> Rikiya Goto</p>
+    <p class="updated">Updated: 2025-12-23</p>
+    </footer>
+  </main>
+
+  <!-- モーダル（作品詳細） -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" type="button" data-close aria-label="閉じる">✕</button>
+      <div class="modal__content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <template id="tpl-job">
+    <div class="modalWork">
+      <div class="modalWork__media">
+        <img src="assets/job_screen.png" alt="WEB求人管理システムの画面（実物スクリーンショット）" />
+        <div class="thumbRow" aria-label="スクリーンショット">
+          <img src="assets/work_job.png" alt="スクリーンショット（サムネ1）" loading="lazy" />
+          <img src="assets/job_screen.png" alt="スクリーンショット（サムネ2）" loading="lazy" />
+        </div>
+      </div>
+      <div class="modalWork__text">
+        <h3 class="modalWork__title" id="modalTitle">WEB求人管理システム</h3>
+        <p class="modalWork__lead">実務型インターンで設計→実装→テストまで一連の工程を経験。2名で開発を行い、私はフロントエンドを担当しました。</p>
+        <div class="kvGrid">
+          <div class="kv"><p class="kv__k">役割</p><p class="kv__v">設計書作成/ フロントエンド</p></div>
+          <div class="kv"><p class="kv__k">工夫</p><p class="kv__v">ヒアリング→付箋でまとめ、相手の意図を理解する</p></div>
+          <div class="kv"><p class="kv__k">学び</p><p class="kv__v">課題の言語化と合意形成が、開発スピードと品質を左右する</p></div>
+          <div class="kv"><p class="kv__k">時期</p><p class="kv__v">10月中旬</p></div>
+          <div class="kv"><p class="kv__k">技術</p><p class="kv__v">Vue / PHP / MySQL </p></div>
+        </div>
+
+        <details class="more">
+          <summary>もう少し詳しく</summary>
+          <div class="more__body">
+            当初は、右も左も分からない状況でしたが、企業の方や先生方と情報交換をおこない、早い段階で設計書完成し、結果的に納品までスムーズに行えました。
+          </div>
+        </details>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-docs">
+    <div class="modalWork">
+      <div class="modalWork__media">
+        <img src="assets/basic_design_preview.png" alt="基本設計書のプレビュー" />
+        <div class="dlRow">
+          <a class="btn btn--ghost" href="assets/basic_design.xlsx" download="WEB求人管理システム_基本設計書.xlsx">基本設計書（xlsx）をダウンロード</a>
+          <a class="btn btn--ghost" href="assets/basic_design.xlsx" target="_blank" rel="noopener">別タブで開く</a>
+        </div>
+      </div>
+      <div class="modalWork__text">
+        <h3 class="modalWork__title" id="modalTitle">基本設計書（WEB求人管理システム）</h3>
+        <p class="modalWork__lead">Excelでの作成でしたので視覚的に見やすい資料作りを徹底しました。</p>
+
+        <div class="kvGrid">
+          <div class="kv"><p class="kv__k">意識したこと</p><p class="kv__v">「誰が読んでも見やすい」資料。インデントなどを統一し読みやすく</p></div>
+          <div class="kv"><p class="kv__k">内容</p><p class="kv__v">システム構成 / ER図 / テーブル定義 / 画面遷移図 / 画面レイアウト図 / 機能一覧 / 処理機能 / エラー処理 / テストケース</p></div>
+          <div class="kv"><p class="kv__k">効果</p><p class="kv__v">実装前の合意形成が早くなり、手戻りのリスクを下げられる</p></div>
+          <div class="kv"><p class="kv__k">作成</p><p class="kv__v">10月中旬</p></div>
+          <div class="kv"><p class="kv__k">ファイル</p><p class="kv__v">Excel（.xlsx）</p></div>
+        </div>
+
+        <details class="more">
+          <summary>ドキュメントの作り方</summary>
+          <div class="more__body">
+            “目的（誰が何に使うか）”を決め、必要な情報を削らない範囲で最小化。視線の流れ（見出し→要点→詳細）を意識して配置し、表現を揃えました。
+          </div>
+        </details>
+      </div>
+    </div>
+  </template>
+
+
+  <template id="tpl-armani">
+    <div class="modalWork modalWork--demo">
+      <div class="modalWork__media">
+        <div class="iframeWrap" aria-label="デモプレビュー">
+          <iframe src="projects/armani/index.html" title="GIORGIO ARMANI サイトリニューアル（デモ）" loading="lazy"></iframe>
+        </div>
+
+        <div class="thumbRow" aria-label="スクリーンショット">
+          <img src="assets/work_armani.png" alt="GIORGIO ARMANI サイトリニューアルのスクリーンショット" loading="lazy" />
+          <img src="assets/armani_slide_01.jpg" alt="サイト内ビジュアル（スライド1）" loading="lazy" />
+          <img src="assets/armani_slide_02.jpg" alt="サイト内ビジュアル（スライド2）" loading="lazy" />
+        </div>
+
+        <div class="dlRow">
+          <a class="btn btn--ghost" href="assets/armani_site.zip" download="GIORGIOARMANI_リニューアルサイト.zip">サイト一式（zip）をダウンロード</a>
+          <a class="btn btn--ghost" href="assets/armani_design.fig" download="GIORGIOARMANI_デザインカンプ.fig">デザインカンプ（fig）をダウンロード</a>
+        </div>
+
+      </div>
+
+      <div class="modalWork__text">
+        <h3 class="modalWork__title" id="modalTitle">GIORGIO ARMANI サイトリニューアル</h3>
+        <p class="modalWork__lead">既存サイトの導線を見直し、余白とタイポグラフィを重視して再設計しました。デザインカンプ（Figma）→コーディングまで一貫して制作。</p>
+
+        <div class="kvGrid">
+          <div class="kv"><p class="kv__k">担当</p><p class="kv__v">デザインカンプ / コーディング</p></div>
+          <div class="kv"><p class="kv__k">工夫</p>どの層の方でも、驚くような洗練された高級感あるデザイン<p class="kv__v"></p></div>
+          <div class="kv"><p class="kv__k">完成</p><p class="kv__v">12月下旬</p></div>
+          <div class="kv"><p class="kv__k">技術</p><p class="kv__v">HTML / CSS / JavaScript / Figma</p></div>
+        </div>
+
+        <details class="more">
+          <summary>補足</summary>
+          <div class="more__body">
+            <ul class="bullets">
+              <li>まずFigmaでレイアウトとコンポーネントのルールを固め、その後に実装へ落とし込みました。</li>
+              <li>上のプレビューは操作できます。大きく確認したい場合は「新規タブで開く」を使ってください。</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </div>
+  </template>
+
+  <script src="script.js" defer></script>
+<div class="versionStamp" aria-hidden="true">v27</div>
+</body>
